@@ -75,7 +75,7 @@ Developers, wallet engineers, and cryptographers are invited to **review and com
 * Hardware and software wallet integration
 
 👉 **Pull Request:** [https://github.com/bitcoin/bips/pull/1999](https://github.com/bitcoin/bips/pull/1999)
-👉 **Repository:** [https://github.com/Coperbyte/EmojiSeed](https://github.com/Coperbyte/EmojiSeed)
+👉 **Repository:** [https://github.com/CoperbyteLLC/EmojiSeed](https://github.com/CoperbyteLLC/EmojiSeed)
 
 ---
 
